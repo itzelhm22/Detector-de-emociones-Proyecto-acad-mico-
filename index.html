@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detector de Emociones</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free/js/all.min.js"></script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    .gradient-bg {
+      background: linear-gradient(to right, #667eea, #764ba2);
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+  <!-- Hero -->
+  <section class="gradient-bg text-white py-32 text-center shadow-xl">
+    <h1 class="text-5xl font-extrabold mb-4 animate-pulse">Detector de Emociones</h1>
+    <p class="text-2xl italic">Apoyando la salud mental de estudiantes con inteligencia artificial</p>
+    <a href="#contexto" class="mt-8 inline-block bg-white text-indigo-600 font-bold px-8 py-3 rounded-full shadow-lg hover:bg-gray-100 transition-all duration-300">Explorar Proyecto</a>
+  </section>
+
+  <!-- Contexto -->
+  <section id="contexto" class="max-w-6xl mx-auto px-6 py-20" data-aos="fade-up">
+    <h2 class="text-4xl font-bold text-indigo-600 mb-6"><i class="fas fa-brain"></i> Contexto y Antecedentes</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white rounded-xl shadow-md p-6">
+        <h3 class="text-lg font-semibold mb-2">Realidad Estudiantil</h3>
+        <p>Muchos enfrentan ansiedad o depresión sin apoyo oportuno.</p>
+      </div>
+      <div class="bg-white rounded-xl shadow-md p-6">
+        <h3 class="text-lg font-semibold mb-2">Tecnología Disponible</h3>
+        <p>La IA permite detectar emociones faciales en tiempo real.</p>
+      </div>
+      <div class="bg-white rounded-xl shadow-md p-6">
+        <h3 class="text-lg font-semibold mb-2">Importancia Actual</h3>
+        <p>Tras la pandemia, la salud emocional es una prioridad.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problemática -->
+  <section class="bg-white py-20" data-aos="fade-up">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-red-500 mb-6"><i class="fas fa-exclamation-triangle"></i> Problemática</h2>
+      <p class="mb-6 text-lg">Los signos de malestar emocional en estudiantes muchas veces no se detectan a tiempo, lo que dificulta la intervención adecuada.</p>
+      <div class="grid md:grid-cols-3 gap-4">
+        <div class="bg-red-100 rounded-lg p-4 shadow">
+          <h3 class="font-semibold text-red-700">Identificación tardía</h3>
+          <p>Las emociones negativas no son visibles fácilmente.</p>
+        </div>
+        <div class="bg-red-100 rounded-lg p-4 shadow">
+          <h3 class="font-semibold text-red-700">Falta de alertas</h3>
+          <p>No existen mecanismos de intervención automatizados.</p>
+        </div>
+        <div class="bg-red-100 rounded-lg p-4 shadow">
+          <h3 class="font-semibold text-red-700">Estigmas sociales</h3>
+          <p>Muchos evitan pedir ayuda por miedo al juicio.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Causas -->
+  <section class="bg-indigo-100 py-20" data-aos="fade-up">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-indigo-700 mb-6"><i class="fas fa-search"></i> Causas del Problema</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-white rounded-xl shadow-lg p-6">
+          <h3 class="font-semibold text-xl mb-2">Factores Internos</h3>
+          <ul class="list-disc pl-5 space-y-1">
+            <li>Presión académica constante.</li>
+            <li>Autoestima baja y miedo al fracaso.</li>
+          </ul>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg p-6">
+          <h3 class="font-semibold text-xl mb-2">Factores Externos</h3>
+          <ul class="list-disc pl-5 space-y-1">
+            <li>Ambientes escolares poco empáticos.</li>
+            <li>Desinterés institucional por la salud emocional.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ <!-- Actores Clave -->
+<section class="py-20 bg-white" data-aos="fade-up">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-4xl font-bold text-gray-800 mb-6">
+      <i class="fas fa-users"></i> Actores Clave
+    </h2>
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+      <div class="p-6 bg-gradient-to-br from-indigo-500 to-indigo-700 text-white rounded-xl shadow-lg">
+        <h3 class="text-xl font-bold">Estudiantes</h3>
+        <p>Reciben apoyo emocional de forma discreta.</p>
+      </div>
+      <div class="p-6 bg-gradient-to-br from-green-500 to-green-700 text-white rounded-xl shadow-lg">
+        <h3 class="text-xl font-bold">Docentes</h3>
+        <p>Actúan como primeros detectores del problema.</p>
+      </div>
+      <div class="p-6 bg-gradient-to-br from-yellow-500 to-yellow-700 text-white rounded-xl shadow-lg">
+        <h3 class="text-xl font-bold">Orientadores</h3>
+        <p>Brindan intervención emocional oportuna.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- CONTINUACIÓN: Plan de Implementación y Métricas -->
+  <section class="bg-white py-20" data-aos="fade-up">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-indigo-600 mb-6"><i class="fas fa-clipboard-check"></i> Plan de Implementación</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-green-100 p-6 rounded-xl shadow-md">
+          <h3 class="text-xl font-semibold text-green-800 mb-2">Fase 1: Piloto</h3>
+          <p>Implementación inicial del sistema en un grupo controlado de aulas físicas o virtuales.</p>
+        </div>
+        <div class="bg-green-100 p-6 rounded-xl shadow-md">
+          <h3 class="text-xl font-semibold text-green-800 mb-2">Fase 2: Capacitación</h3>
+          <p>Entrenamiento a orientadores, tutores y docentes sobre el uso ético y funcional de la plataforma.</p>
+        </div>
+        <div class="bg-green-100 p-6 rounded-xl shadow-md">
+          <h3 class="text-xl font-semibold text-green-800 mb-2">Fase 3: Escalado</h3>
+          <p>Extensión del sistema a otras aulas y niveles educativos dentro de la institución.</p>
+        </div>
+        <div class="bg-green-100 p-6 rounded-xl shadow-md">
+          <h3 class="text-xl font-semibold text-green-800 mb-2">Fase 4: Evaluación</h3>
+          <p>Revisión de métricas de uso, precisión de alertas, retroalimentación de usuarios y mejora continua.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-gray-100 py-20" data-aos="fade-up">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-gray-800 mb-6"><i class="fas fa-chart-line"></i> Métricas de Éxito</h2>
+      <ul class="list-disc pl-6 text-lg space-y-2">
+        <li>🔔 Número de alertas generadas por detección de emociones negativas.</li>
+        <li>🧠 Porcentaje de estudiantes canalizados a orientación después de una alerta.</li>
+        <li>📈 Evaluación de impacto en bienestar emocional y reducción de incidentes escolares.</li>
+        <li>📝 Satisfacción de docentes y orientadores con el sistema.</li>
+      </ul>
+    </div>
+  </section>
+
+ <!-- Análisis Estratégico -->
+<section class="bg-white py-20" data-aos="fade-up">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-4xl font-bold text-indigo-700 mb-10 flex items-center">
+      <i class="fas fa-globe mr-3 text-5xl"></i>
+      <span>Análisis Estratégico</span>
+    </h2>
+    <div class="grid sm:grid-cols-1 md:grid-cols-2 gap-y-10 gap-x-16 items-start">
+      <div>
+        <h3 class="text-2xl font-semibold mb-2 text-indigo-600">Impacto de la Globalización</h3>
+        <p>La globalización ha incrementado la exposición de estudiantes a redes sociales, comparaciones constantes y presión académica internacional, exacerbando la ansiedad y estrés emocional.</p>
+      </div>
+      <div>
+        <h3 class="text-2xl font-semibold mb-2 text-indigo-600">Alcance del Problema</h3>
+        <p>Aunque el enfoque inicial es local (instituciones educativas específicas), el problema es de carácter global, ya que afecta a jóvenes en todo el mundo, especialmente en entornos escolarizados.</p>
+      </div>
+      <div>
+        <h3 class="text-2xl font-semibold mb-2 text-indigo-600">Relaciones entre Actores</h3>
+        <p>Los docentes y orientadores colaboran como puente entre la detección<br class="hidden md:inline">y la atención. Las autoridades escolares facilitan o frenan el uso de tecnología. Padres y estudiantes deben ser sensibilizados para aceptar 
+          <br class="hidden md:inline">el sistema.</p>
+      </div>
+      <div>
+        <h3 class="text-2xl font-semibold mb-2 text-indigo-600">Poder e Influencia</h3>
+        <p>Los directivos tienen el poder de decisión sobre su implementación. Los orientadores y docentes tienen alta influencia en el uso cotidiano. Los desarrolladores actúan como facilitadores.</p>
+      </div>
+      <div>
+        <h3 class="text-2xl font-semibold mb-2 text-indigo-600">Implicaciones Sociales</h3>
+        <p>La no detección emocional puede derivar en abandono escolar, autolesiones o bajo rendimiento. Implementar este sistema contribuye <br class="hidden md:inline">a romper estigmas y promover ambientes educativos más humanos.</p>
+      </div>
+      <div>
+        <h3 class="text-2xl font-semibold mb-2 text-indigo-600">Interrelaciones entre Causas</h3>
+        <p>La presión académica se intensifica con ambientes poco empáticos. La falta de orientación adecuada agrava los problemas personales, y sin apoyo emocional, se crean ciclos de silencio y aislamiento.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Recomendaciones -->
+  <section class="bg-indigo-600 text-white py-20" data-aos="fade-up">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="text-4xl font-bold mb-6"><i class="fas fa-lightbulb"></i> Recomendaciones</h2>
+      <ul class="space-y-4 text-lg">
+        <li>✅ Aplicar inteligencia artificial en plataformas escolares.</li>
+        <li>✅ Capacitar al personal educativo en uso de estas herramientas.</li>
+        <li>✅ Establecer protocolos de privacidad y seguimiento ético.</li>
+        <li>✅ Medir impacto mediante alertas efectivas y evaluación.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section class="bg-gray-900 text-white py-16 text-center">
+    <h2 class="text-2xl font-bold mb-2">¿Te interesa colaborar o conocer más?</h2>
+    <p class="mb-4">Este proyecto busca transformar el bienestar estudiantil con IA.</p>
+    <p class="text-sm">Desarrollado por <strong>Itzel Hernández, Patricio Jimenez, Marco Campos y Kevin Salas </strong></p>
+  </section>
+
+  <script>
+    AOS.init();
+  </script>
+</body>
+</html>
